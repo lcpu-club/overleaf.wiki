@@ -36,6 +36,13 @@ Please pay attention to following options:
  - SANDBOXED_COMPILES_HOST_DIR: be especially careful that this directory should be `your sharelatex_data directory on the host` + `/data/compiles` as this will be volume mounted into the compile container.
  - other values: update according to your needs. you should set OVERLEAF_BEHIND_PROXY: 'true' OVERLEAF_SECURE_COOKIE: 'true' if you'll use reverse proxy.
 
+Finally, start overleaf with:
+```bash
+docker compose up -d
+```
+
+And now you can head to your Overleaf instance!
+
 ## Creating and Managing users
 
 Once the Overleaf instance is running, visit the `/launchpad` page to set up your first admin user. 
