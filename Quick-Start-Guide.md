@@ -25,7 +25,7 @@ mkdir overleaf && cd overleaf
 
 # wget docker-compose.yml and necessary files
 wget https://github.com/lcpu-club/overleaf/raw/refs/heads/main/docker-compose.yml
-wget https://github.com/lcpu-club/overleaf/raw/refs/heads/main/mongodb-init-replica-set.js
+curl https://github.com/lcpu-club/overleaf/raw/refs/heads/main/server-ce/mongodb-init-replica-set.js --create-dirs --output server-ce/mongodb-init-replica-set.js
 
 # modify docker-compose.yml
 $EDITOR docker-compose.yml
